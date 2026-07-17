@@ -1,0 +1,362 @@
+[
+  {
+    "cid": "IN",
+    "sid": "IN.01",
+    "stateName": "Andaman and Nicobar Islands",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.02",
+    "stateName": "Andhra Pradesh",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.03",
+    "stateName": "Assam",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.05",
+    "stateName": "Chandigarh",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.06",
+    "stateName": "Dadra and Nagar Haveli",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.07",
+    "stateName": "NCT",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.09",
+    "stateName": "Gujarat",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.10",
+    "stateName": "Haryana",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.11",
+    "stateName": "Himachal Pradesh",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.12",
+    "stateName": "Kashmir",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.13",
+    "stateName": "Kerala",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.14",
+    "stateName": "Laccadives",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.16",
+    "stateName": "Maharashtra",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.17",
+    "stateName": "Manipur",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.18",
+    "stateName": "Meghalaya",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.19",
+    "stateName": "Karnataka",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.20",
+    "stateName": "Nagaland",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.21",
+    "stateName": "Odisha",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.22",
+    "stateName": "Pondicherry",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.23",
+    "stateName": "Punjab",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.24",
+    "stateName": "Rajasthan",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.25",
+    "stateName": "Tamil Nadu",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.26",
+    "stateName": "Tripura",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.28",
+    "stateName": "West Bengal",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.29",
+    "stateName": "Sikkim",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.30",
+    "stateName": "Arunachal Pradesh",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.31",
+    "stateName": "Mizoram",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.32",
+    "stateName": "Daman and Diu",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.33",
+    "stateName": "Goa",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.34",
+    "stateName": "Bihar",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.35",
+    "stateName": "Madhya Pradesh",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.36",
+    "stateName": "Uttar Pradesh",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.37",
+    "stateName": "Chhattisgarh",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.38",
+    "stateName": "Jharkhand",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.39",
+    "stateName": "Uttarakhand",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "cid": "IN",
+    "sid": "IN.40",
+    "stateName": "Telangana",
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  }
+]

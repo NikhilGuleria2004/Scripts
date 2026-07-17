@@ -1,0 +1,16 @@
+{
+  "name": "jobswaale-migrate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-off legacy MySQL dump -> MongoDB migration for JobsWaale",
+  "main": "migrate.js",
+  "scripts": {
+    "dry-run": "node migrate.js --dry-run",
+    "migrate": "node migrate.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongodb": "^7.5.0",
+    "mongoose": "^8.0.0"
+  }
+}

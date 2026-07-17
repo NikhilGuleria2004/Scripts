@@ -1,0 +1,902 @@
+[
+  {
+    "id": "1",
+    "name": "B.COM",
+    "sortingNo": 0,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "2",
+    "name": "12th",
+    "sortingNo": 1,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "3",
+    "name": "b.sc",
+    "sortingNo": 2,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "4",
+    "name": "graduate",
+    "sortingNo": 3,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "5",
+    "name": "BA",
+    "sortingNo": 4,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "6",
+    "name": "ITI",
+    "sortingNo": 5,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "7",
+    "name": "MBA",
+    "sortingNo": 6,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "8",
+    "name": "B.A",
+    "sortingNo": 7,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "9",
+    "name": "bca",
+    "sortingNo": 8,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "10",
+    "name": "B.voc.",
+    "sortingNo": 9,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "11",
+    "name": "B.voc",
+    "sortingNo": 10,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "12",
+    "name": "M.COM",
+    "sortingNo": 11,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "13",
+    "name": "Ayesha",
+    "sortingNo": 12,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "14",
+    "name": "b.sc.",
+    "sortingNo": 13,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "15",
+    "name": "B.A., B.ed.",
+    "sortingNo": 14,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "16",
+    "name": "B.com.",
+    "sortingNo": 15,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "17",
+    "name": "12th+ ITI",
+    "sortingNo": 16,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "18",
+    "name": "M.A in Economics",
+    "sortingNo": 17,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "19",
+    "name": "MBA in HR",
+    "sortingNo": 18,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "20",
+    "name": "b.a,b.ed",
+    "sortingNo": 19,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "21",
+    "name": "M.A",
+    "sortingNo": 20,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "22",
+    "name": "m.sc(chemistry)",
+    "sortingNo": 21,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "23",
+    "name": "B com.",
+    "sortingNo": 22,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "24",
+    "name": "12th , ITI",
+    "sortingNo": 23,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "25",
+    "name": "MA(english),b.Ed",
+    "sortingNo": 24,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "26",
+    "name": "B.Pharmacy",
+    "sortingNo": 25,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "27",
+    "name": "M.sc mathematics",
+    "sortingNo": 26,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "28",
+    "name": "B. Com (Accountancy) Honours",
+    "sortingNo": 27,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "29",
+    "name": "B.A Economics",
+    "sortingNo": 28,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "30",
+    "name": "B. com",
+    "sortingNo": 29,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "31",
+    "name": "Msc.IT",
+    "sortingNo": 30,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "32",
+    "name": "Bsc",
+    "sortingNo": 31,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "33",
+    "name": "MCA",
+    "sortingNo": 32,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "34",
+    "name": "10+2",
+    "sortingNo": 33,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "35",
+    "name": "+2",
+    "sortingNo": 34,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "36",
+    "name": "graduation",
+    "sortingNo": 35,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "37",
+    "name": "12",
+    "sortingNo": 36,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "38",
+    "name": "mcom",
+    "sortingNo": 37,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "39",
+    "name": "M.com, B.ed",
+    "sortingNo": 38,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "40",
+    "name": "b. com  1 year diploma of EEE",
+    "sortingNo": 39,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "41",
+    "name": "Graduated",
+    "sortingNo": 40,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "42",
+    "name": "10th,12th",
+    "sortingNo": 41,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "43",
+    "name": "10th.      +2.",
+    "sortingNo": 42,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "44",
+    "name": "Bachelor degree",
+    "sortingNo": 43,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "45",
+    "name": "graduation with DICABP diploma",
+    "sortingNo": 44,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "46",
+    "name": "B com",
+    "sortingNo": 45,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "47",
+    "name": "doing dicabp course with my graduation",
+    "sortingNo": 46,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "48",
+    "name": "12th pass",
+    "sortingNo": 47,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "49",
+    "name": "12th + Diploma",
+    "sortingNo": 48,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "50",
+    "name": "graduation and diploma",
+    "sortingNo": 49,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "51",
+    "name": "10+2 and diploma(polytechnic)",
+    "sortingNo": 50,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "52",
+    "name": "Ashish Bhatt",
+    "sortingNo": 51,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "53",
+    "name": "Post graduate",
+    "sortingNo": 52,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "54",
+    "name": "BCA, MCA",
+    "sortingNo": 53,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "55",
+    "name": "b tech",
+    "sortingNo": 54,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "56",
+    "name": "bba",
+    "sortingNo": 55,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "57",
+    "name": "m. com",
+    "sortingNo": 56,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "58",
+    "name": "9506244298",
+    "sortingNo": 57,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "59",
+    "name": "B.A ,b.ed & one year DICA diploma",
+    "sortingNo": 58,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "60",
+    "name": "3years diploma in electrical engineering from Govt poly hmr , 1 year diploma in DICA in LSI HMR",
+    "sortingNo": 59,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "61",
+    "name": "BA+pgdca+one year DICA diploma",
+    "sortingNo": 60,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "62",
+    "name": "BCA (Pursuing) & MERN Stack",
+    "sortingNo": 61,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "63",
+    "name": "Bcom",
+    "sortingNo": 62,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "64",
+    "name": "Iti Electrition",
+    "sortingNo": 63,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "65",
+    "name": "M.A, B.ed",
+    "sortingNo": 64,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "66",
+    "name": "B.com, Dicabp",
+    "sortingNo": 65,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "67",
+    "name": "B.com Test",
+    "sortingNo": 66,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "68",
+    "name": "BBA graduated",
+    "sortingNo": 67,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "69",
+    "name": "null",
+    "sortingNo": 68,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "70",
+    "name": "null hypothesis",
+    "sortingNo": 69,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "71",
+    "name": "10th ,12th,B.A ,M.A PGDCA, dica",
+    "sortingNo": 70,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "72",
+    "name": "BBA , DICABP",
+    "sortingNo": 71,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "73",
+    "name": "Post Graduation",
+    "sortingNo": 72,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "74",
+    "name": "12th, fashion designing",
+    "sortingNo": 73,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "75",
+    "name": "10th and 12th",
+    "sortingNo": 74,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "76",
+    "name": "10th 12th",
+    "sortingNo": 75,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "77",
+    "name": "b.a.",
+    "sortingNo": 76,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "78",
+    "name": "BA, DICA course in lord Shiva institute hamirpur",
+    "sortingNo": 77,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "79",
+    "name": "12th and 2 years diploma in fashion designing",
+    "sortingNo": 78,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "80",
+    "name": "10th and 12th 2year diploma",
+    "sortingNo": 79,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "81",
+    "name": "10th hp bose dharmshala 12th hp bose dharmshala BA IGNOU",
+    "sortingNo": 80,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "82",
+    "name": "10th/12th hp board dharamshala",
+    "sortingNo": 81,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "83",
+    "name": "12th from HPBOSE DHARAMSHALA",
+    "sortingNo": 82,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "84",
+    "name": "i have done +2 in HP board and I am doing 1 year DICABP course in Lord Shiva institute",
+    "sortingNo": 83,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "85",
+    "name": "B.A. Graduate",
+    "sortingNo": 84,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "86",
+    "name": "Web Designing",
+    "sortingNo": 85,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "87",
+    "name": "Graduation inm any stream",
+    "sortingNo": 86,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "88",
+    "name": "Graduation in any stream",
+    "sortingNo": 87,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "89",
+    "name": "Diploma in computer",
+    "sortingNo": 88,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "90",
+    "name": "No Qualification",
+    "sortingNo": 89,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  }
+]

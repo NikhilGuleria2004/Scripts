@@ -1,0 +1,422 @@
+[
+  {
+    "id": "1",
+    "industryType": "Administration",
+    "sortingNo": 1,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "2",
+    "industryType": "Agriculture",
+    "sortingNo": 2,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "3",
+    "industryType": "Aviation",
+    "sortingNo": 3,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "4",
+    "industryType": "Advertising",
+    "sortingNo": 4,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "5",
+    "industryType": "Art & Craft",
+    "sortingNo": 5,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "6",
+    "industryType": "Banking",
+    "sortingNo": 6,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "7",
+    "industryType": "Beauty & Wellness",
+    "sortingNo": 7,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "8",
+    "industryType": "Call Centre & BPO",
+    "sortingNo": 8,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "9",
+    "industryType": "Construction",
+    "sortingNo": 9,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "10",
+    "industryType": "Consultancy",
+    "sortingNo": 10,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "11",
+    "industryType": "Chemical",
+    "sortingNo": 11,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "12",
+    "industryType": "Education",
+    "sortingNo": 12,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "13",
+    "industryType": "Entertainment",
+    "sortingNo": 13,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "14",
+    "industryType": "Fashion",
+    "sortingNo": 14,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "15",
+    "industryType": "Finance & Accounting",
+    "sortingNo": 15,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "16",
+    "industryType": "Food Manufacturing",
+    "sortingNo": 16,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "17",
+    "industryType": "Hospitality",
+    "sortingNo": 17,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "18",
+    "industryType": "Human Resources",
+    "sortingNo": 18,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "19",
+    "industryType": "Insurance",
+    "sortingNo": 19,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "20",
+    "industryType": "Law",
+    "sortingNo": 20,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "21",
+    "industryType": "Mining",
+    "sortingNo": 21,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "22",
+    "industryType": "Manufacturing",
+    "sortingNo": 22,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "23",
+    "industryType": "Metal Fabrication",
+    "sortingNo": 23,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "24",
+    "industryType": "Medical & Healthcare",
+    "sortingNo": 24,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "25",
+    "industryType": "Media",
+    "sortingNo": 25,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "26",
+    "industryType": "Marketing",
+    "sortingNo": 26,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "27",
+    "industryType": "Printing & Publishing",
+    "sortingNo": 27,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "28",
+    "industryType": "Public Administration",
+    "sortingNo": 28,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "29",
+    "industryType": "Real Estate",
+    "sortingNo": 29,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "30",
+    "industryType": "Retail",
+    "sortingNo": 30,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "31",
+    "industryType": "Software",
+    "sortingNo": 31,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "32",
+    "industryType": "Sales",
+    "sortingNo": 32,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "33",
+    "industryType": "Transportation",
+    "sortingNo": 33,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "34",
+    "industryType": "Textile",
+    "sortingNo": 34,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "35",
+    "industryType": "Tools & Hardware",
+    "sortingNo": 35,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "36",
+    "industryType": "Telecom",
+    "sortingNo": 36,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "37",
+    "industryType": "Veterinary",
+    "sortingNo": 37,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "38",
+    "industryType": "Wholesale & Distribution",
+    "sortingNo": 38,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "39",
+    "industryType": "Automobile",
+    "sortingNo": 39,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "40",
+    "industryType": "Multi Tasking",
+    "sortingNo": 40,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "41",
+    "industryType": "Home Decor & Interior",
+    "sortingNo": 41,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "42",
+    "industryType": "Healthcare",
+    "sortingNo": 42,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  }
+]

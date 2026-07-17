@@ -1,0 +1,362 @@
+[
+  {
+    "id": "1",
+    "categoryName": "Engineering",
+    "sortingNo": 0,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "2",
+    "categoryName": "Financial Services",
+    "sortingNo": 1,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "3",
+    "categoryName": "Banking",
+    "sortingNo": 2,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "4",
+    "categoryName": "Security & Safety",
+    "sortingNo": 3,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "5",
+    "categoryName": "Training",
+    "sortingNo": 4,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "6",
+    "categoryName": "Public Service",
+    "sortingNo": 5,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "7",
+    "categoryName": "Real Estate",
+    "sortingNo": 6,
+    "status": "inactive",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "8",
+    "categoryName": "Independent & Freelance",
+    "sortingNo": 7,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "9",
+    "categoryName": "IT & Telecoms",
+    "sortingNo": 8,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "10",
+    "categoryName": "Marketing & Communication",
+    "sortingNo": 9,
+    "status": "inactive",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "11",
+    "categoryName": "Babysitting & Nanny Work",
+    "sortingNo": 10,
+    "status": "inactive",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "12",
+    "categoryName": "Human Resources",
+    "sortingNo": 11,
+    "status": "inactive",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "13",
+    "categoryName": "Medical & Healthcare",
+    "sortingNo": 12,
+    "status": "inactive",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "14",
+    "categoryName": "Tourism & Restaurants",
+    "sortingNo": 13,
+    "status": "inactive",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "15",
+    "categoryName": "Transportation & Logistics",
+    "sortingNo": 14,
+    "status": "inactive",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "46",
+    "categoryName": "Education",
+    "sortingNo": 15,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "55",
+    "categoryName": "Accounts",
+    "sortingNo": 16,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "58",
+    "categoryName": "Fashion",
+    "sortingNo": 17,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "61",
+    "categoryName": "Restaurant & Hotel",
+    "sortingNo": 18,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "64",
+    "categoryName": "Telecalling ",
+    "sortingNo": 19,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "67",
+    "categoryName": "Receptionist & Front Office Executive",
+    "sortingNo": 20,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "70",
+    "categoryName": "Field Sales",
+    "sortingNo": 21,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "73",
+    "categoryName": "Education & Teaching",
+    "sortingNo": 22,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "76",
+    "categoryName": "Retail",
+    "sortingNo": 23,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "79",
+    "categoryName": "Human Resources",
+    "sortingNo": 24,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "82",
+    "categoryName": "Beautician",
+    "sortingNo": 25,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "85",
+    "categoryName": "Electrical Engineer",
+    "sortingNo": 26,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "88",
+    "categoryName": "Content Writing",
+    "sortingNo": 27,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "91",
+    "categoryName": "Computer",
+    "sortingNo": 28,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "94",
+    "categoryName": "Admin & Back Office",
+    "sortingNo": 29,
+    "status": "inactive",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "97",
+    "categoryName": "Hospital",
+    "sortingNo": 30,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "100",
+    "categoryName": "Back Office",
+    "sortingNo": 31,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "103",
+    "categoryName": "chemical",
+    "sortingNo": 32,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "106",
+    "categoryName": "Automobile",
+    "sortingNo": 33,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "109",
+    "categoryName": "Multi Tasking",
+    "sortingNo": 34,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "115",
+    "categoryName": "AI Manager",
+    "sortingNo": 35,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "jobType": "Full-time",
+    "sortingNo": 0,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "2",
+    "jobType": "Part-time",
+    "sortingNo": 1,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "3",
+    "jobType": "Temporary",
+    "sortingNo": 2,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "4",
+    "jobType": "Contract",
+    "sortingNo": 3,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "5",
+    "jobType": "Internship",
+    "sortingNo": 4,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "16",
+    "jobType": "WFH",
+    "sortingNo": 5,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "id": "19",
+    "jobType": "WFO",
+    "sortingNo": 6,
+    "status": "active",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  }
+]

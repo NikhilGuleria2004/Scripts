@@ -1,0 +1,50 @@
+[
+  {
+    "category": "Employer",
+    "planName": "Regular List",
+    "planSubtitle": "FREE",
+    "cost": 0,
+    "planValidity": "Weekly",
+    "planType": "Free",
+    "displayOrder": 1,
+    "badge": "FREE",
+    "showBadge": false,
+    "status": "inactive",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "category": "Employer",
+    "planName": "Premium 30 days",
+    "planSubtitle": "Urgent",
+    "cost": 99,
+    "planValidity": "Monthly",
+    "planType": "Paid",
+    "displayOrder": 2,
+    "badge": "Urgent",
+    "showBadge": false,
+    "status": "inactive",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  },
+  {
+    "category": "Employer",
+    "planName": "Premium 90 days",
+    "planSubtitle": "Premium",
+    "cost": 129,
+    "planValidity": "Quarterly",
+    "planType": "Paid",
+    "displayOrder": 3,
+    "badge": "Premium",
+    "showBadge": true,
+    "status": "inactive",
+    "ip": "",
+    "login": "6a59fe2e1d1ea6038b07ac48",
+    "updatedLogin": "6a59fe2e1d1ea6038b07ac48",
+    "isDeleted": false
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "job": "6a59fe2e1d1ea6038b07b17e",
+    "candidate": "6a59fe2e1d1ea6038b07b0ba",
+    "status": "Applied",
+    "appliedDate": "2025-09-27T08:20:40.000Z"
+  },
+  {
+    "job": "6a59fe2e1d1ea6038b07b180",
+    "candidate": "6a59fe2e1d1ea6038b07b0ba",
+    "status": "Applied",
+    "appliedDate": "2025-09-27T08:21:09.000Z"
+  },
+  {
+    "job": "6a59fe2e1d1ea6038b07b17e",
+    "candidate": "6a59fe2e1d1ea6038b07b0d6",
+    "status": "Applied",
+    "appliedDate": "2025-10-07T05:46:17.000Z"
+  },
+  {
+    "job": "6a59fe2e1d1ea6038b07b183",
+    "candidate": "6a59fe2e1d1ea6038b07b0c4",
+    "status": "Applied",
+    "appliedDate": "2026-04-24T11:45:19.000Z"
+  },
+  {
+    "job": "6a59fe2e1d1ea6038b07b185",
+    "candidate": "6a59fe2e1d1ea6038b07b0c4",
+    "status": "Applied",
+    "appliedDate": "2026-04-25T06:01:37.000Z"
+  },
+  {
+    "job": "6a59fe2e1d1ea6038b07b180",
+    "candidate": "6a59fe2e1d1ea6038b07b116",
+    "status": "Applied",
+    "appliedDate": "2026-05-08T02:29:35.000Z"
+  },
+  {
+    "job": "6a59fe2e1d1ea6038b07b17d",
+    "candidate": "6a59fe2e1d1ea6038b07b116",
+    "status": "Applied",
+    "appliedDate": "2026-05-08T02:29:58.000Z"
+  },
+  {
+    "job": "6a59fe2e1d1ea6038b07b17b",
+    "candidate": "6a59fe2e1d1ea6038b07b116",
+    "status": "Applied",
+    "appliedDate": "2026-05-08T02:34:27.000Z"
+  },
+  {
+    "job": "6a59fe2e1d1ea6038b07b186",
+    "candidate": "6a59fe2e1d1ea6038b07b11e",
+    "status": "Shortlisted",
+    "appliedDate": "2026-05-08T09:10:26.000Z"
+  },
+  {
+    "job": "6a59fe2e1d1ea6038b07b17e",
+    "candidate": "6a59fe2e1d1ea6038b07b116",
+    "status": "Applied",
+    "appliedDate": "2026-05-08T03:34:37.000Z"
+  },
+  {
+    "job": "6a59fe2e1d1ea6038b07b185",
+    "candidate": "6a59fe2e1d1ea6038b07b110",
+    "status": "Applied",
+    "appliedDate": "2026-05-17T00:18:22.000Z"
+  },
+  {
+    "job": "6a59fe2e1d1ea6038b07b186",
+    "candidate": "6a59fe2e1d1ea6038b07b12c",
+    "status": "Applied",
+    "appliedDate": "2026-05-21T17:36:22.000Z"
+  },
+  {
+    "job": "6a59fe2e1d1ea6038b07b17c",
+    "candidate": "6a59fe2e1d1ea6038b07b112",
+    "status": "Shortlisted",
+    "appliedDate": "2026-06-17T06:06:41.000Z"
+  },
+  {
+    "job": "6a59fe2e1d1ea6038b07b17e",
+    "candidate": "6a59fe2e1d1ea6038b07b146",
+    "status": "Applied",
+    "appliedDate": "2026-06-21T03:05:30.000Z"
+  },
+  {
+    "job": "6a59fe2e1d1ea6038b07b181",
+    "candidate": "6a59fe2e1d1ea6038b07b146",
+    "status": "Applied",
+    "appliedDate": "2026-06-22T21:58:09.000Z"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "counts": {
+    "Job": 4,
+    "Application": 3
+  },
+  "skipped": {
+    "Role": 1,
+    "User": 287,
+    "Country": 252,
+    "State": 36,
+    "District": 71,
+    "City": 217,
+    "IndustryType": 42,
+    "JobCategory": 36,
+    "JobType": 7,
+    "Qualification": 89,
+    "Plan": 3,
+    "Page": 4,
+    "Jobseeker": 273,
+    "Employer": 13,
+    "Job": 11,
+    "Application": 12
+  },
+  "warnings": [
+    "JWapply.id=1 could not be mapped (post_id=5 -> job false, user_id=362 -> jobseeker true), skipping.",
+    "JWapply.id=2 could not be mapped (post_id=1 -> job false, user_id=362 -> jobseeker true), skipping.",
+    "JWapply.id=3 could not be mapped (post_id=2 -> job false, user_id=325 -> jobseeker true), skipping.",
+    "JWapply.id=4 could not be mapped (post_id=4 -> job false, user_id=325 -> jobseeker true), skipping.",
+    "JWapply.id=5 could not be mapped (post_id=4 -> job false, user_id=318 -> jobseeker true), skipping.",
+    "JWapply.id=6 could not be mapped (post_id=1 -> job false, user_id=365 -> jobseeker false), skipping.",
+    "JWapply.id=7 could not be mapped (post_id=2 -> job false, user_id=365 -> jobseeker false), skipping.",
+    "JWapply.id=8 could not be mapped (post_id=6 -> job false, user_id=370 -> jobseeker false), skipping.",
+    "JWapply.id=9 could not be mapped (post_id=5 -> job false, user_id=370 -> jobseeker false), skipping.",
+    "JWapply.id=10 could not be mapped (post_id=4 -> job false, user_id=370 -> jobseeker false), skipping.",
+    "JWapply.id=11 could not be mapped (post_id=3 -> job false, user_id=370 -> jobseeker false), skipping.",
+    "JWapply.id=12 could not be mapped (post_id=6 -> job false, user_id=371 -> jobseeker true), skipping.",
+    "JWapply.id=13 could not be mapped (post_id=5 -> job false, user_id=371 -> jobseeker true), skipping.",
+    "JWapply.id=14 could not be mapped (post_id=4 -> job false, user_id=371 -> jobseeker true), skipping.",
+    "JWapply.id=15 could not be mapped (post_id=3 -> job false, user_id=371 -> jobseeker true), skipping.",
+    "JWapply.id=16 could not be mapped (post_id=9 -> job false, user_id=372 -> jobseeker false), skipping.",
+    "JWapply.id=17 could not be mapped (post_id=9 -> job false, user_id=370 -> jobseeker false), skipping.",
+    "JWapply.id=18 could not be mapped (post_id=10 -> job false, user_id=375 -> jobseeker true), skipping.",
+    "JWapply.id=19 could not be mapped (post_id=3 -> job false, user_id=318 -> jobseeker true), skipping.",
+    "JWapply.id=20 could not be mapped (post_id=10 -> job false, user_id=377 -> jobseeker true), skipping.",
+    "JWapply.id=33 could not be mapped (post_id=22 -> job true, user_id=422 -> jobseeker false), skipping."
+  ],
+  "errors": [
+    "Failed to create Qualification ({\"name\":\"/^B\\\\.COM$/i\"}): E11000 duplicate key error collection: jobswaale.qualifications index: id_1 dup key: { id: \"1\" }"
+  ]
+}
