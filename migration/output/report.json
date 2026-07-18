@@ -1,11 +1,7 @@
 {
   "counts": {
-    "Job": 4,
-    "Application": 3
-  },
-  "skipped": {
     "Role": 1,
-    "User": 287,
+    "User": 286,
     "Country": 252,
     "State": 36,
     "District": 71,
@@ -13,13 +9,18 @@
     "IndustryType": 42,
     "JobCategory": 36,
     "JobType": 7,
-    "Qualification": 89,
+    "Qualification": 90,
     "Plan": 3,
     "Page": 4,
-    "Jobseeker": 273,
+    "Jobseeker": 272,
     "Employer": 13,
-    "Job": 11,
-    "Application": 12
+    "Job": 14,
+    "Application": 15
+  },
+  "skipped": {
+    "User": 1,
+    "Jobseeker": 1,
+    "Job": 1
   },
   "warnings": [
     "JWapply.id=1 could not be mapped (post_id=5 -> job false, user_id=362 -> jobseeker true), skipping.",
@@ -44,7 +45,5 @@
     "JWapply.id=20 could not be mapped (post_id=10 -> job false, user_id=377 -> jobseeker true), skipping.",
     "JWapply.id=33 could not be mapped (post_id=22 -> job true, user_id=422 -> jobseeker false), skipping."
   ],
-  "errors": [
-    "Failed to create Qualification ({\"name\":\"/^B\\\\.COM$/i\"}): E11000 duplicate key error collection: jobswaale.qualifications index: id_1 dup key: { id: \"1\" }"
-  ]
+  "errors": []
 }
