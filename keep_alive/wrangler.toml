@@ -1,0 +1,8 @@
+name = "freecrm-keepalive"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+# Every 10 minutes. Render free web services spin down after 15 minutes of
+# inactivity, so a 10-minute cadence stays comfortably under that.
+[triggers]
+crons = ["*/10 * * * *"]
